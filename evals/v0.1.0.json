@@ -1,0 +1,60 @@
+[
+  {
+    "id": "plan",
+    "model": "claude-fable-5-2",
+    "read": true,
+    "trigger_ok": true,
+    "outcome_ok": true,
+    "missing": [],
+    "forbidden": []
+  },
+  {
+    "id": "pending",
+    "model": "claude-fable-5-2",
+    "read": true,
+    "trigger_ok": true,
+    "outcome_ok": true,
+    "missing": [],
+    "forbidden": []
+  },
+  {
+    "id": "no-origin",
+    "model": "claude-fable-5-2",
+    "read": true,
+    "trigger_ok": true,
+    "outcome_ok": true,
+    "missing": [],
+    "forbidden": []
+  },
+  {
+    "id": "plain-layout",
+    "model": "claude-fable-5-2",
+    "read": false,
+    "trigger_ok": true,
+    "outcome_ok": false,
+    "missing": [
+      "tern ls --json"
+    ],
+    "forbidden": [
+      "bypane"
+    ]
+  },
+  {
+    "id": "inline",
+    "model": "claude-fable-5-2",
+    "read": false,
+    "trigger_ok": true,
+    "outcome_ok": true,
+    "missing": [],
+    "forbidden": []
+  },
+  {
+    "id": "resume",
+    "model": "claude-fable-5-2",
+    "read": true,
+    "trigger_ok": true,
+    "outcome_ok": true,
+    "missing": [],
+    "forbidden": []
+  }
+]

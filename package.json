@@ -1,0 +1,11 @@
+{
+  "name": "@ericjuta/tern-bypane",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Agent skill for an interactive Bypane companion beside a Tern terminal block",
+  "license": "MIT",
+  "repository": "github:ericjuta/tern-bypane",
+  "files": ["skills/tern-bypane/SKILL.md", "skills/tern-bypane/agents/openai.yaml", "skills/tern-bypane/scripts/companion.py"],
+  "scripts": {"test": "python3 -m unittest discover -s tests -v"},
+  "omp": {}
+}

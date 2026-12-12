@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+*.tgz
+node_modules/
+evals/local/

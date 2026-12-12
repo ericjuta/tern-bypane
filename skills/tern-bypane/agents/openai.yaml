@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tern + Bypane"
+  short_description: "Put interactive reviews beside your Tern block"
+  default_prompt: "Use $tern-bypane to show a review checklist beside my current Tern block and read back my feedback."
